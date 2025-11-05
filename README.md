@@ -1,3 +1,13 @@
+# Example to Demonstrate flags sdk & data sharing between Client and Server components
+
+This uses a clean way to share data between client and server, without having to build logic at multiple places.
+
+## Best Practice
+
+- Flags sdk feature flag is the only place where the feature logic is computed. 
+- User interactions based feature change is provisioned via cookie
+- Cookie is always updated at server side, and the feature is maintained at the server side
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

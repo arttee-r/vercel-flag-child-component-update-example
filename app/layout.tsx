@@ -24,10 +24,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <main style={{ padding: 32 }}>
+          {/* Shared feature flag UI for all pages */}
+          {/* Uncomment below if you want Child1/Child2 on every page, otherwise keep only in page.tsx */}
+          {/* <Child1 /> */}
+          {/* <Child2 /> */}
+          {children}
+        </main>
       </body>
     </html>
   );
