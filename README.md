@@ -24,11 +24,9 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. And you should see ![this](./app/assets/output.png)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+When you update the vlaue in child 2 client component, the cookies are updated via server actions and revalidates the feature flag, and also the server route (child1) that depends on this value. This is all internally handled by Next.js
 
 ## Learn More
 
